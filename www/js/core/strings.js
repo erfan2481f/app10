@@ -1,0 +1,25 @@
+/* Shared UI strings. Screen-specific strings are registered next to their screens. */
+AK.i18n.add([
+  ['app.name', 'اخگر', 'Akhgar'],
+  ['app.tag', 'یک شعله. پنج سرزمین. یک شبِ بی‌پایان.', 'One flame. Five lands. A night without end.'],
+  ['ok', 'باشه', 'OK'], ['cancel', 'نه', 'Cancel'], ['yes', 'آره', 'Yes'], ['no', 'نه', 'No'],
+  ['close', 'بستن', 'Close'], ['back', 'بازگشت', 'Back'], ['next', 'ادامه', 'Continue'], ['skip', 'رد کردن', 'Skip'],
+  ['start', 'شروع', 'Start'], ['claim', 'دریافت', 'Claim'], ['claimed', 'گرفته شد', 'Claimed'], ['buy', 'خرید', 'Buy'],
+  ['equip', 'انتخاب', 'Equip'], ['equipped', 'انتخاب‌شده', 'Equipped'], ['use', 'استفاده', 'Use'], ['burn', 'سوزاندن', 'Burn'],
+  ['share', 'اشتراک‌گذاری', 'Share'], ['copy', 'کپی', 'Copy'], ['copied', 'کپی شد', 'Copied'], ['paste', 'جای‌گذاری', 'Paste'],
+  ['locked', 'قفل', 'Locked'], ['owned', 'داری', 'Owned'], ['free', 'رایگان', 'Free'], ['new', 'تازه', 'New'],
+  ['confirm', 'مطمئنی؟', 'Are you sure?'], ['details', 'جزئیات', 'Details'], ['all', 'همه', 'All'], ['none', 'هیچ', 'None'],
+  ['cur.coin', 'سکه', 'Coins'], ['cur.gem', 'جواهر', 'Gems'], ['cur.xp', 'تجربه', 'XP'], ['cur.dinar', 'دینار', 'Dinar'],
+  ['res.flame', 'شعله', 'Flame'], ['res.supply', 'توشه', 'Supplies'], ['res.hope', 'امید', 'Hope'], ['res.day', 'روز', 'Day'],
+  ['stat.heart', 'دل', 'Heart'], ['stat.mind', 'ذهن', 'Mind'], ['stat.tongue', 'زبان', 'Tongue'], ['stat.hands', 'دست', 'Hands'],
+  ['nav.journey', 'سفر', 'Journey'], ['nav.hall', 'تالار', 'Hall'], ['nav.market', 'بازارچه', 'Market'], ['nav.quests', 'ماموریت', 'Quests'], ['nav.me', 'من', 'Me'],
+  ['boot.start', 'شروع', 'Start'], ['boot.hint', 'برای بهترین تجربه صدا را روشن کن', 'Sound on is best'],
+  ['boot.recovered', 'ذخیره‌ی خراب بود؛ از نسخه‌ی پشتیبان برگشتیم', 'Your save was damaged; restored from backup'],
+  ['boot.volatile', 'ذخیره‌ی دائمی در این دستگاه ممکن نیست؛ پیشرفت فقط تا بستن برنامه می‌ماند', 'Persistent storage is unavailable; progress lasts until you close the app'],
+  ['err.soft', 'یک خطای کوچک رخ داد؛ سفر امن است', 'A small error happened; your journey is safe'],
+  ['exit.title', 'خروج از اخگر؟', 'Leave Akhgar?'], ['exit.body', 'پیشرفتت ذخیره است. شعله منتظرت می‌ماند.', 'Your progress is saved. The flame will wait.'], ['exit.yes', 'خروج', 'Leave'],
+  ['hint.ok', 'فهمیدم', 'Got it'],
+  ['lang.fa', 'فارسی', 'فارسی'], ['lang.en', 'English', 'English'],
+  ['time.min', 'دقیقه', 'min'], ['time.hr', 'ساعت', 'h'], ['time.d', 'روز', 'd'],
+  ['unit.day', '{n} روز', '{n} days']
+]);
